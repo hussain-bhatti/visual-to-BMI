@@ -116,22 +116,3 @@ This writes confusion matrices and metrics under `reports/`, which is ignored by
 ```powershell
 python -m src.models.export_torchscript --model models/fusion_best.pth --out models/fusion_best.pt
 ```
-
-## GitHub Upload
-
-From this folder:
-
-```powershell
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo>.git
-git push -u origin main
-```
-
-Notes:
-
-- Do not commit `venv/`, `dataset/`, `__pycache__/`, generated CSVs, captured images, or reports.
-- The included `models/fusion_best.pth` is about 45 MB. GitHub accepts files under 100 MB, but Git LFS or GitHub Releases are better for future larger model weights.
-- The dataset is not redistributed in this repo. Request access through `minjiang.aca@gmail.com` and review the dataset source/license and privacy requirements before publishing any images or derived labels.
