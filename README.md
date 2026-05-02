@@ -1,5 +1,7 @@
 # Visual Body to BMI
 
+Real-time gender and BMI prediction from body images using computer vision.
+
 Estimate BMI from full-body images using MediaPipe-based anthropometric features and machine-learning models. The project includes preprocessing utilities, an SVR baseline, a FusionNet model that combines image features with body-ratio features, single-image prediction, evaluation, and realtime capture.
 
 ## Repository Contents
