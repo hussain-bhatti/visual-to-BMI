@@ -1,0 +1,39 @@
+# Python cache/build files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local environments
+venv/
+.venv/
+env/
+.env
+.env.*
+
+# Notebooks and editor/system files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets and generated preprocessing outputs
+dataset/*
+!dataset/.gitkeep
+data/*.csv
+data/visuals/
+!data/.gitkeep
+
+# Runtime outputs
+captured*.jpg
+reports/
+*.log
+
+# Keep trained models in the repo for now. Move future large weights to
+# Git LFS or GitHub Releases if they approach GitHub's 100 MB file limit.
